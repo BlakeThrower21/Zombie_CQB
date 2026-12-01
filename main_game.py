@@ -19,9 +19,7 @@ pygame.mixer.music.load("background.mp3")
 pygame.mixer.music.set_volume(0.4)
 pygame.mixer.music.play(-1)
 
-grass = pygame.image.load(
-    r"kenney_top-down-shooter\PNG\Tiles\tile_06.png"
-).convert()
+grass = pygame.image.load(r"kenney_top-down-shooter\PNG\Tiles\tile_06.png").convert()
 for x in range(0, 13):
     for y in range(0, 11):
         gs.blit(grass, (x * ts, y * ts))
